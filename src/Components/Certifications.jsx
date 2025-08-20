@@ -1,5 +1,5 @@
 import React from "react";
-import certIcon from "../assets/images/certificate.webp";
+import certIcon from "../assets/images/Certificate.webp";
 import MagnetLines from "./MagnetLines";
 import { LazyLoadImage } from "react-lazy-load-image-component";
 
