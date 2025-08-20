@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { LazyLoadImage } from "react-lazy-load-image-component";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import { FaCookieBite } from "react-icons/fa6";
-import logo from "../assets/images/Logo-Nikhil.webp";
+import logo from "../assets/images/Nikhil.webp";
 
 const Footer = () => {
   const [showPopup, setShowPopup] = useState(false);
@@ -41,7 +41,7 @@ const Footer = () => {
   return (
     <footer className="bg-black relative text-white overflow-hidden">
       <div className="py-10 md:py-16  ">
-        <div className="max-w-7xl md:mx-auto px-4 lg:px-8 grid grid-cols-1 md:grid-cols-6 gap-4 lg:gap-12 bg-white/30 backdrop-blur-2xl py-2 md:py-4 rounded-xl mx-2">
+        <div className="max-w-7xl md:mx-auto px-4 lg:px-8 grid grid-cols-1 md:grid-cols-6 gap-4 lg:gap-8 bg-white/30 backdrop-blur-2xl py-2 md:py-4 rounded-xl mx-2">
           <div className="sm:col-span-1 flex flex-col items-center text-center lg:items-start lg:text-left">
             <LazyLoadImage
               src={logo}

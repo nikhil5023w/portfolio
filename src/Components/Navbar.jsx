@@ -37,22 +37,22 @@ const Navbar1 = () => {
         }`}
       >
         <div className="max-w-7xl mx-auto px-2 lg:px-4 flex items-center justify-between relative my-1 sm:my-0">
-          <div className="flex-shrink-0 z-10">
-            <button
-              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="focus:outline-none py-1"
-            >
-              <LazyLoadImage
-                src={Logo}
-                loading="lazy"
-                alt="Logo"
-                className="h-10 md:h-8 lg:h-16 w-auto brightness-150"
-              />
-            </button>
-          </div>
+          {/* Left - Logo */}
 
-          {/* Center - Nav Buttons */}
-          <ul className="absolute left-1/2 -translate-x-1/2 hidden md:flex items-center space-x-4 lg:space-x-8 font-bold text-sm lg:text-[15px] py-2">
+          <button
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            className="focus:outline-none"
+          >
+            <LazyLoadImage
+              src={Logo}
+              loading="lazy"
+              alt="Logo"
+              className="h-10 lg:h-16 w-auto brightness-150"
+            />
+          </button>
+
+          {/* Center - Nav */}
+          <ul className="flex-1 hidden md:flex items-center justify-center space-x-6 lg:space-x-10 font-bold text-sm md:text-base lg:text-lg py-2">
             {[
               { label: "Home", id: "Home" },
               { label: "About", id: "About" },
@@ -75,11 +75,13 @@ const Navbar1 = () => {
               </li>
             ))}
           </ul>
+
+          {/* Right - Buttons */}
           <div className="flex items-center gap-2 z-10">
             <div className="hidden md:block py-2">
               <button
                 onClick={() => setShowModal(true)}
-                className="bg-[#B6B09F] text-white  border-transparent hover:border-[#B6B09F] border-2 hover:bg-transparent hover:text-[#B6B09F] hover:font-bold px-3 lg:px-5 py-1 lg:py-[6px] rounded-2xl transition duration-300"
+                className="bg-[#B6B09F] text-white border-2 border-transparent hover:border-[#B6B09F] hover:bg-transparent hover:text-[#B6B09F] hover:font-bold px-3 lg:px-5 py-1 lg:py-[6px] rounded-2xl transition duration-300"
               >
                 Let’s Talk
               </button>
@@ -93,7 +95,7 @@ const Navbar1 = () => {
             </button>
             <button
               onClick={() => setOpenRight(true)}
-              className="md:hidden text-3xl text-black py-2 hover:text-[#B6B09F]"
+              className="md:hidden text-3xl text-black hover:text-[#B6B09F] py-2 lg:py-0"
             >
               ☰
             </button>

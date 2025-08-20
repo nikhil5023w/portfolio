@@ -130,7 +130,15 @@ export default function Hero() {
               color="cyan"
               speed="5s"
             >
-              <button className="px-2 sm:px-6 py-2 sm:py-3 text-white rounded-lg transition ">
+              <button
+                onClick={() => {
+                  const section = document.getElementById("Project");
+                  if (section) {
+                    section.scrollIntoView({ behavior: "smooth" });
+                  }
+                }}
+                className="px-2 sm:px-6 py-2 sm:py-3 text-white rounded-lg transition"
+              >
                 Explore My Work
               </button>
             </StarBorder>
